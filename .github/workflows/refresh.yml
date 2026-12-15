@@ -15,8 +15,12 @@ jobs:
     runs-on: ubuntu-latest
     environment: github-pages
     steps:
-      - uses: actions/checkout@v4
-      - run: if [ -n "$DATA_KEY" ]; then node refresh.mjs; fi
+      - uses: actions/checkout@v6
+      - name: Refresh listings or retain the last snapshot
+        run: |
+          if [ -n "$DATA_KEY" ]; then
+            node refresh.mjs || node fallback.mjs
+          fi
         env:
           DATA_KEY: ${{ secrets.DATA_KEY }}
       - run: mkdir public && cp index.html app.js animals.js config.js public/
