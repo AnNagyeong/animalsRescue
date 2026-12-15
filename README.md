@@ -4,7 +4,7 @@
 
 - **공공데이터** ④ [농림축산검역본부 국가동물보호정보시스템 구조동물 조회 서비스](https://www.data.go.kr/data/15098931/openapi.do)
 - **기술** HTML, CSS, Vanilla JavaScript, Firebase Authentication, Cloud Firestore, Kakao Maps, Node.js, GitHub Actions
-- **GitHub Pages 배포 예정 주소** [품으로](https://annagyeong.github.io/animalsRescue/)
+- **GitHub Pages 배포 주소** [품으로](https://annagyeong.github.io/animalsRescue/)
 
 ## 주요 기능
 
@@ -28,5 +28,5 @@ Node.js 22 이상에서 node preview.mjs를 실행하고 [로컬 웹앱](http://
 
 1. Settings → Pages → Source에서 GitHub Actions를 선택합니다.
 2. Settings → Secrets and variables → Actions의 Secrets에 DATA_KEY와 KAKAO_JAVASCRIPT_KEY를 등록합니다. DATA_KEY가 없으면 저장된 공고를 사용합니다.
-3. Actions → Publish → Run workflow로 배포합니다. 자동 배포를 원하면 Actions의 Variables에 PAGES_ENABLED를 true로 등록합니다. main에 푸시하거나 6시간 간격으로 실행됩니다.
+3. Actions → Publish → Run workflow로 배포합니다. main에 푸시하거나 6시간 간격으로 실행됩니다.
 4. Firebase Authentication에서 이메일/비밀번호를 활성화하고 배포 호스트를 승인된 도메인에 추가합니다. 기본 Firestore에 firestore.rules가 적용되어 있는지 확인합니다. config.js는 animals-e0f93의 공개 웹 앱 설정입니다.
